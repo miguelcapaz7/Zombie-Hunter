@@ -1,12 +1,55 @@
 # Zombie-Hunter
 
-## Description 
-Zombie Hunter! A basic mini-game developed with HTML, CSS, and JavaScript. 
+A simple browser-based zombie shooting game built with **HTML, CSS, and
+JavaScript**.
 
-Images of zombies appear in random places on the screen and the user has to kill them by clicking on them. The first Zombie appears in a random place on the screen. Once the user clicks on it, the zombie dies.
-The score is also displayed on the screen where killing the zombie will increase the score.
+## Description
 
-This game was developed in the Fundamental Web Technologies course at BCIT, in order to learn the basics of HTML, CSS, and JavaScript.
+Zombie-Hunter is a mini-game where zombies appear at random positions on
+the screen. Click on each zombie to take it down and increase your
+score.
 
-## Play
-Try the game here: https://miguelcapaz7.github.io/Zombie-Hunter/
+The game was developed as part of the **Fundamental Web Technologies**
+course at the British Columbia Institute of Technology (BCIT) to
+practice the fundamentals of HTML, CSS, and JavaScript.
+
+## Play the Game
+
+Play the game here:
+
+<https://miguelcapaz7.github.io/Zombie-Hunter/>
+
+## How to Play
+
+1.  Open the game in your browser.
+2.  Look for the zombie that appears on the screen.
+3.  Click on the zombie to take it down.
+4.  Each successful hit increases your score.
+5.  Keep playing and try to get a higher score!
+
+## Project Structure
+
+``` text
+Zombie-Hunter/
+├── css/          # Stylesheets
+├── images/       # Game images and graphics
+├── js/           # JavaScript files
+├── src/
+│   └── audio/    # Audio assets
+├── index.html    # Main game page
+└── README.md     # Project documentation
+```
+
+## Technologies Used
+
+-   HTML
+-   CSS
+-   JavaScript
+
+## Running Locally
+
+No build tools or package installation are required.
+
+1.  Clone or download this repository.
+2.  Open the project folder.
+3.  Open `index.html` in a web browser.
